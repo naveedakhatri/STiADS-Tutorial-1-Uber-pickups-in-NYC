@@ -1,1 +1,1 @@
-# STiADS-Tutorial-1-Uber-pickups-in-NYC-
+# STiADS-Tutorial-1-Uber-pickups-in-NYC
