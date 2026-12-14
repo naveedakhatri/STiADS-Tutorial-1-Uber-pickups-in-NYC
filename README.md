@@ -29,8 +29,7 @@ This project follows the Streamlit introductory tutorial and demonstrates the de
 - PyDeck
 
 ## Live Application
-
-### [🚕 Open Uber Pickups in NYC](https://stiads-tutorial-1-naveed.streamlit.app/)
+[Open the Streamlit App](https://stiads-tutorial-1-naveed.streamlit.app/)
 
 ## Author
 
